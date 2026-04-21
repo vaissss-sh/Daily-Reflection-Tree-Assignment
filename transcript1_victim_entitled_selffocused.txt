@@ -1,0 +1,72 @@
+==================================================
+      DAILY REFLECTION TREE      
+==================================================
+
+>> Welcome to the Daily Reflection Tree. Let's explore your mindset today.
+
+Question: An important project deadline was missed today because another team didn't deliver. How do you mentally frame this?
+  1. It's unfair, I couldn't control this.
+  2. I should have anticipated the dependency risk.
+  3. It's their fault entirely.
+
+Select an option (number): 1
+
+Question: Since you feel the delay was largely out of your hands, what is your preferred immediate next step?
+  1. Escalate to management to formally lay blame.
+  2. Complain to a colleague to vent frustration.
+  3. Document everything so I don't get punished.
+
+Select an option (number): 1
+
+--- Reflection: Notice how focusing on external blame might protect your ego, but leaves you feeling powerless to change the outcome. ---
+
+>> Let's move to consider how you view your responsibilities in relation to the organization.
+
+Question: A colleague asks for help on a task outside your job description. You are already busy. What is your internal response?
+  1. I'm too busy, they should figure it out.
+  2. I'll help if it visibly gets me credit with the boss.
+  3. I'll help because the team's success is paramount.
+  4. I will guide them briefly so they can learn.
+
+Select an option (number): 1
+
+Question: When you decide to prioritize your own tasks over helping out, the main justification is usually:
+  1. My job description doesn't cover this.
+  2. I haven't been promoted or paid enough to care.
+  3. I only do extras if it's tied to my KPIs.
+
+Select an option (number): 1
+
+--- Reflection: Operating strictly within your job description protects your time, but an entitlement mindset can limit your broader impact. ---
+
+>> Finally, let's look at the radius of your focus: self vs. others.
+
+Question: When your team wins a major success, your very first thought is usually about:
+  1. How this elevates my personal status.
+  2. How this validates my hard work.
+  3. How this positively impacts my team.
+  4. How this advances the company's mission.
+
+Select an option (number): 1
+
+Question: You have the opportunity to take on a highly visible project that guarantees personal recognition but might exhaust your team's resources. You:
+  1. Take it immediately; it's great for my career.
+  2. Take it, and try to manage the fallout later.
+  3. Decline it to protect the team's balance.
+
+Select an option (number): 1
+
+--- Reflection: Focusing on your personal trajectory is often necessary for career growth, but it can isolate you from the collective mission. ---
+
+>> Thank you for reflecting today. Assembling your profile...
+
+==================================================
+End of Reflection. Your behavioral profile indicates the signals collected across the three psychological axes.
+
+Profile Summary Based on Gathered Signals:
+ - Victim (External): 2
+ - Entitlement: 2
+ - Self-focused: 2
+
+Thank you for taking the time to reflect.
+==================================================

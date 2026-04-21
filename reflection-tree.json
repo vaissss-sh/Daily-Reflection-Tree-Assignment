@@ -1,0 +1,496 @@
+[
+  {
+    "id": "START",
+    "type": "bridge",
+    "text": "Welcome to the Daily Reflection Tree. Let's explore your mindset today.",
+    "next": "A1_Q1"
+  },
+  {
+    "id": "A1_Q1",
+    "type": "question",
+    "text": "An important project deadline was missed today because another team didn't deliver. How do you mentally frame this?",
+    "options": [
+      "It's unfair, I couldn't control this.",
+      "I should have anticipated the dependency risk.",
+      "It's their fault entirely."
+    ]
+  },
+  {
+    "id": "A1_D1",
+    "type": "decision",
+    "rules": [
+      {
+        "if": [
+          "It's unfair, I couldn't control this."
+        ],
+        "goto": "A1_Q2",
+        "signal": "axis1:external"
+      },
+      {
+        "if": [
+          "I should have anticipated the dependency risk."
+        ],
+        "goto": "A1_Q3",
+        "signal": "axis1:internal"
+      },
+      {
+        "if": [
+          "It's their fault entirely."
+        ],
+        "goto": "A1_Q2",
+        "signal": "axis1:external"
+      }
+    ]
+  },
+  {
+    "id": "A1_Q2",
+    "type": "question",
+    "text": "Since you feel the delay was largely out of your hands, what is your preferred immediate next step?",
+    "options": [
+      "Escalate to management to formally lay blame.",
+      "Complain to a colleague to vent frustration.",
+      "Document everything so I don't get punished."
+    ]
+  },
+  {
+    "id": "A1_D2",
+    "type": "decision",
+    "rules": [
+      {
+        "if": [
+          "Escalate to management to formally lay blame."
+        ],
+        "goto": "A1_R1",
+        "signal": "axis1:external"
+      },
+      {
+        "if": [
+          "Complain to a colleague to vent frustration."
+        ],
+        "goto": "A1_R1",
+        "signal": "axis1:external"
+      },
+      {
+        "if": [
+          "Document everything so I don't get punished."
+        ],
+        "goto": "A1_R1",
+        "signal": "axis1:external"
+      }
+    ]
+  },
+  {
+    "id": "A1_Q3",
+    "type": "question",
+    "text": "Since you took ownership of the dependency risk, how will you adjust your approach?",
+    "options": [
+      "I'll establish tighter check-ins next time.",
+      "I will build in a buffer for external dependencies.",
+      "I'll help the other team unblock their issues now."
+    ]
+  },
+  {
+    "id": "A1_D3",
+    "type": "decision",
+    "rules": [
+      {
+        "if": [
+          "I'll establish tighter check-ins next time."
+        ],
+        "goto": "A1_R2",
+        "signal": "axis1:internal"
+      },
+      {
+        "if": [
+          "I will build in a buffer for external dependencies."
+        ],
+        "goto": "A1_R2",
+        "signal": "axis1:internal"
+      },
+      {
+        "if": [
+          "I'll help the other team unblock their issues now."
+        ],
+        "goto": "A1_R2",
+        "signal": "axis1:internal"
+      }
+    ]
+  },
+  {
+    "id": "A1_R1",
+    "type": "reflection",
+    "text": "Reflection: Notice how focusing on external blame might protect your ego, but leaves you feeling powerless to change the outcome.",
+    "next": "A2_B1"
+  },
+  {
+    "id": "A1_R2",
+    "type": "reflection",
+    "text": "Reflection: Notice how taking extreme ownership increases your workload, but maximizes your agency and control over outcomes.",
+    "next": "A2_B1"
+  },
+  {
+    "id": "A2_B1",
+    "type": "bridge",
+    "text": "Let's move to consider how you view your responsibilities in relation to the organization.",
+    "next": "A2_Q1"
+  },
+  {
+    "id": "A2_Q1",
+    "type": "question",
+    "text": "A colleague asks for help on a task outside your job description. You are already busy. What is your internal response?",
+    "options": [
+      "I'm too busy, they should figure it out.",
+      "I'll help if it visibly gets me credit with the boss.",
+      "I'll help because the team's success is paramount.",
+      "I will guide them briefly so they can learn."
+    ]
+  },
+  {
+    "id": "A2_D1",
+    "type": "decision",
+    "rules": [
+      {
+        "if": [
+          "I'm too busy, they should figure it out."
+        ],
+        "goto": "A2_Q2",
+        "signal": "axis2:entitlement"
+      },
+      {
+        "if": [
+          "I'll help if it visibly gets me credit with the boss."
+        ],
+        "goto": "A2_Q2",
+        "signal": "axis2:entitlement"
+      },
+      {
+        "if": [
+          "I'll help because the team's success is paramount."
+        ],
+        "goto": "A2_Q3",
+        "signal": "axis2:contribution"
+      },
+      {
+        "if": [
+          "I will guide them briefly so they can learn."
+        ],
+        "goto": "A2_Q3",
+        "signal": "axis2:contribution"
+      }
+    ]
+  },
+  {
+    "id": "A2_Q2",
+    "type": "question",
+    "text": "When you decide to prioritize your own tasks over helping out, the main justification is usually:",
+    "options": [
+      "My job description doesn't cover this.",
+      "I haven't been promoted or paid enough to care.",
+      "I only do extras if it's tied to my KPIs."
+    ]
+  },
+  {
+    "id": "A2_D2",
+    "type": "decision",
+    "rules": [
+      {
+        "if": [
+          "My job description doesn't cover this."
+        ],
+        "goto": "A2_R1",
+        "signal": "axis2:entitlement"
+      },
+      {
+        "if": [
+          "I haven't been promoted or paid enough to care."
+        ],
+        "goto": "A2_R1",
+        "signal": "axis2:entitlement"
+      },
+      {
+        "if": [
+          "I only do extras if it's tied to my KPIs."
+        ],
+        "goto": "A2_R1",
+        "signal": "axis2:entitlement"
+      }
+    ]
+  },
+  {
+    "id": "A2_Q3",
+    "type": "question",
+    "text": "You notice a critical but unassigned broken process. How do you proceed?",
+    "options": [
+      "I assume someone else will eventually fix it.",
+      "I ignore it because bringing it up means I have to own it.",
+      "I alert the team and offer to draft a solution."
+    ]
+  },
+  {
+    "id": "A2_D3",
+    "type": "decision",
+    "rules": [
+      {
+        "if": [
+          "I assume someone else will eventually fix it."
+        ],
+        "goto": "A2_R2",
+        "signal": "axis2:entitlement"
+      },
+      {
+        "if": [
+          "I ignore it because bringing it up means I have to own it."
+        ],
+        "goto": "A2_R2",
+        "signal": "axis2:entitlement"
+      },
+      {
+        "if": [
+          "I alert the team and offer to draft a solution."
+        ],
+        "goto": "A2_R3",
+        "signal": "axis2:contribution"
+      }
+    ]
+  },
+  {
+    "id": "A2_Q4",
+    "type": "question",
+    "text": "If you are expecting a raise soon, what is the core reason you feel you deserve it?",
+    "options": [
+      "Because I show up and do my basic duties.",
+      "Because of the measurable extra value I've created.",
+      "Because I've been here longer than others."
+    ]
+  },
+  {
+    "id": "A2_D4",
+    "type": "decision",
+    "rules": [
+      {
+        "if": [
+          "Because I show up and do my basic duties."
+        ],
+        "goto": "A2_R1",
+        "signal": "axis2:entitlement"
+      },
+      {
+        "if": [
+          "Because of the measurable extra value I've created."
+        ],
+        "goto": "A2_R3",
+        "signal": "axis2:contribution"
+      },
+      {
+        "if": [
+          "Because I've been here longer than others."
+        ],
+        "goto": "A2_R1",
+        "signal": "axis2:entitlement"
+      }
+    ]
+  },
+  {
+    "id": "A2_R1",
+    "type": "reflection",
+    "text": "Reflection: Operating strictly within your job description protects your time, but an entitlement mindset can limit your broader impact.",
+    "next": "A3_B1"
+  },
+  {
+    "id": "A2_R2",
+    "type": "reflection",
+    "text": "Reflection: Avoiding extra work prevents burnout, but ignoring broken systems affects everyone's productivity.",
+    "next": "A2_Q4"
+  },
+  {
+    "id": "A2_R3",
+    "type": "reflection",
+    "text": "Reflection: Making contributions outside your explicit role drives organizational success, though it requires energy and boundaries.",
+    "next": "A3_B1"
+  },
+  {
+    "id": "A3_B1",
+    "type": "bridge",
+    "text": "Finally, let's look at the radius of your focus: self vs. others.",
+    "next": "A3_Q1"
+  },
+  {
+    "id": "A3_Q1",
+    "type": "question",
+    "text": "When your team wins a major success, your very first thought is usually about:",
+    "options": [
+      "How this elevates my personal status.",
+      "How this validates my hard work.",
+      "How this positively impacts my team.",
+      "How this advances the company's mission."
+    ]
+  },
+  {
+    "id": "A3_D1",
+    "type": "decision",
+    "rules": [
+      {
+        "if": [
+          "How this elevates my personal status."
+        ],
+        "goto": "A3_Q2",
+        "signal": "axis3:self"
+      },
+      {
+        "if": [
+          "How this validates my hard work."
+        ],
+        "goto": "A3_Q2",
+        "signal": "axis3:self"
+      },
+      {
+        "if": [
+          "How this positively impacts my team."
+        ],
+        "goto": "A3_Q3",
+        "signal": "axis3:altro"
+      },
+      {
+        "if": [
+          "How this advances the company's mission."
+        ],
+        "goto": "A3_Q3",
+        "signal": "axis3:altro"
+      }
+    ]
+  },
+  {
+    "id": "A3_Q2",
+    "type": "question",
+    "text": "You have the opportunity to take on a highly visible project that guarantees personal recognition but might exhaust your team's resources. You:",
+    "options": [
+      "Take it immediately; it's great for my career.",
+      "Take it, and try to manage the fallout later.",
+      "Decline it to protect the team's balance."
+    ]
+  },
+  {
+    "id": "A3_D2",
+    "type": "decision",
+    "rules": [
+      {
+        "if": [
+          "Take it immediately; it's great for my career."
+        ],
+        "goto": "A3_R1",
+        "signal": "axis3:self"
+      },
+      {
+        "if": [
+          "Take it, and try to manage the fallout later."
+        ],
+        "goto": "A3_R1",
+        "signal": "axis3:self"
+      },
+      {
+        "if": [
+          "Decline it to protect the team's balance."
+        ],
+        "goto": "A3_R2",
+        "signal": "axis3:altro"
+      }
+    ]
+  },
+  {
+    "id": "A3_Q3",
+    "type": "question",
+    "text": "A junior employee is struggling and it indirectly affects your pace. Your instinct is to:",
+    "options": [
+      "I feel annoyed that they are slowing me down.",
+      "I try to find a quick fix so I can get back to my work.",
+      "I set aside time to mentor them and build their skills."
+    ]
+  },
+  {
+    "id": "A3_D3",
+    "type": "decision",
+    "rules": [
+      {
+        "if": [
+          "I feel annoyed that they are slowing me down."
+        ],
+        "goto": "A3_R1",
+        "signal": "axis3:self"
+      },
+      {
+        "if": [
+          "I try to find a quick fix so I can get back to my work."
+        ],
+        "goto": "A3_R1",
+        "signal": "axis3:self"
+      },
+      {
+        "if": [
+          "I set aside time to mentor them and build their skills."
+        ],
+        "goto": "A3_R2",
+        "signal": "axis3:altro"
+      }
+    ]
+  },
+  {
+    "id": "A3_Q4",
+    "type": "question",
+    "text": "If you had to define your ultimate driver at work, it is:",
+    "options": [
+      "To be the smartest or most successful person in the room.",
+      "To create something of lasting value for others.",
+      "To achieve a state of personal comfort and ease."
+    ]
+  },
+  {
+    "id": "A3_D4",
+    "type": "decision",
+    "rules": [
+      {
+        "if": [
+          "To be the smartest or most successful person in the room."
+        ],
+        "goto": "A3_R1",
+        "signal": "axis3:self"
+      },
+      {
+        "if": [
+          "To create something of lasting value for others."
+        ],
+        "goto": "A3_R2",
+        "signal": "axis3:altro"
+      },
+      {
+        "if": [
+          "To achieve a state of personal comfort and ease."
+        ],
+        "goto": "A3_R1",
+        "signal": "axis3:self"
+      }
+    ]
+  },
+  {
+    "id": "A3_R1",
+    "type": "reflection",
+    "text": "Reflection: Focusing on your personal trajectory is often necessary for career growth, but it can isolate you from the collective mission.",
+    "next": "A3_B2"
+  },
+  {
+    "id": "A3_R2",
+    "type": "reflection",
+    "text": "Reflection: Focusing your radius on others creates high-trust environments and self-transcendence, extending your influence beyond just yourself.",
+    "next": "A3_B2"
+  },
+  {
+    "id": "A3_B2",
+    "type": "bridge",
+    "text": "Thank you for reflecting today. Assembling your profile...",
+    "next": "SUMMARY"
+  },
+  {
+    "id": "SUMMARY",
+    "type": "summary",
+    "text": "End of Reflection. Your behavioral profile indicates the signals collected across the three psychological axes."
+  }
+]

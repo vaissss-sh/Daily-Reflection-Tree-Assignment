@@ -1,0 +1,72 @@
+==================================================
+      DAILY REFLECTION TREE      
+==================================================
+
+>> Welcome to the Daily Reflection Tree. Let's explore your mindset today.
+
+Question: An important project deadline was missed today because another team didn't deliver. How do you mentally frame this?
+  1. It's unfair, I couldn't control this.
+  2. I should have anticipated the dependency risk.
+  3. It's their fault entirely.
+
+Select an option (number): 2
+
+Question: Since you took ownership of the dependency risk, how will you adjust your approach?
+  1. I'll establish tighter check-ins next time.
+  2. I will build in a buffer for external dependencies.
+  3. I'll help the other team unblock their issues now.
+
+Select an option (number): 1
+
+--- Reflection: Notice how taking extreme ownership increases your workload, but maximizes your agency and control over outcomes. ---
+
+>> Let's move to consider how you view your responsibilities in relation to the organization.
+
+Question: A colleague asks for help on a task outside your job description. You are already busy. What is your internal response?
+  1. I'm too busy, they should figure it out.
+  2. I'll help if it visibly gets me credit with the boss.
+  3. I'll help because the team's success is paramount.
+  4. I will guide them briefly so they can learn.
+
+Select an option (number): 3
+
+Question: You notice a critical but unassigned broken process. How do you proceed?
+  1. I assume someone else will eventually fix it.
+  2. I ignore it because bringing it up means I have to own it.
+  3. I alert the team and offer to draft a solution.
+
+Select an option (number): 3
+
+--- Reflection: Making contributions outside your explicit role drives organizational success, though it requires energy and boundaries. ---
+
+>> Finally, let's look at the radius of your focus: self vs. others.
+
+Question: When your team wins a major success, your very first thought is usually about:
+  1. How this elevates my personal status.
+  2. How this validates my hard work.
+  3. How this positively impacts my team.
+  4. How this advances the company's mission.
+
+Select an option (number): 3
+
+Question: A junior employee is struggling and it indirectly affects your pace. Your instinct is to:
+  1. I feel annoyed that they are slowing me down.
+  2. I try to find a quick fix so I can get back to my work.
+  3. I set aside time to mentor them and build their skills.
+
+Select an option (number): 3
+
+--- Reflection: Focusing your radius on others creates high-trust environments and self-transcendence, extending your influence beyond just yourself. ---
+
+>> Thank you for reflecting today. Assembling your profile...
+
+==================================================
+End of Reflection. Your behavioral profile indicates the signals collected across the three psychological axes.
+
+Profile Summary Based on Gathered Signals:
+ - Victor (Internal): 2
+ - Contribution: 2
+ - Others-focused: 2
+
+Thank you for taking the time to reflect.
+==================================================
